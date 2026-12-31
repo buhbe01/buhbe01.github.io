@@ -29,7 +29,7 @@
     var mail = "mailto:" + e(demo.contact_email) + "?subject=" + encodeURIComponent("Website for " + b.name);
 
     var h = "";
-    if (demo.enabled) h += '<div class="demo-bar" role="note"><div class="wrap"><span><strong>Preview.</strong> ' + e(demo.by) + " built this for " + e(b.name) + ". It isn't public yet.</span><a href=\"" + mail + '">Make it yours</a></div></div>';
+    if (demo.enabled) h += '<div class="demo-bar" role="note"><div class="wrap"><span><strong>Preview.</strong> ' + e(demo.by) + " built this for " + e(String(b.name).replace(/\.$/, "")) + ". It isn't public yet.</span><a href=\"" + mail + '">Make it yours</a></div></div>';
     h += '<header class="top"><div class="wrap"><a class="brand" href="#top">' + e(nm) + '</a><nav class="nav" aria-label="Sections"><a href="#services">Services</a>' +
       (gal.length >= 3 ? '<a href="#work">Work</a>' : "") + (rev.length ? '<a href="#reviews">Reviews</a>' : "") +
       '<a href="#contact">Contact</a></nav><a class="btn btn-trade" href="' + tel + '">' + PHONE + '<span class="lbl">Call </span><span class="hnum">' + e(b.phone) + "</span></a></div></header>";
